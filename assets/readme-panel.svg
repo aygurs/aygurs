@@ -1,0 +1,271 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080" role="img" aria-labelledby="title desc">
+<title id="title">Aydin Gursoy GitHub profile panel</title>
+<desc id="desc">Retro-tech GitHub profile panel showcasing Aydin Gursoy, his software engineering journey, projects, stack and achievements.</desc>
+<defs><linearGradient id="bggrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#091321"/><stop offset="100%" stop-color="#07101b"/></linearGradient><linearGradient id="panelgrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0f1d30"/><stop offset="100%" stop-color="#0b1625"/></linearGradient></defs>
+<rect x="0" y="0" width="1600" height="1080" rx="0" fill="url(#bggrad)" />
+<line x1="0" y1="0" x2="0" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="40" y1="0" x2="40" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="80" y1="0" x2="80" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="120" y1="0" x2="120" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="160" y1="0" x2="160" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="200" y1="0" x2="200" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="240" y1="0" x2="240" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="280" y1="0" x2="280" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="320" y1="0" x2="320" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="360" y1="0" x2="360" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="400" y1="0" x2="400" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="440" y1="0" x2="440" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="480" y1="0" x2="480" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="520" y1="0" x2="520" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="560" y1="0" x2="560" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="600" y1="0" x2="600" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="640" y1="0" x2="640" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="680" y1="0" x2="680" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="720" y1="0" x2="720" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="760" y1="0" x2="760" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="800" y1="0" x2="800" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="840" y1="0" x2="840" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="880" y1="0" x2="880" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="920" y1="0" x2="920" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="960" y1="0" x2="960" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="1000" y1="0" x2="1000" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="1040" y1="0" x2="1040" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="1080" y1="0" x2="1080" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="1120" y1="0" x2="1120" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="1160" y1="0" x2="1160" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="1200" y1="0" x2="1200" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="1240" y1="0" x2="1240" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="1280" y1="0" x2="1280" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="1320" y1="0" x2="1320" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="1360" y1="0" x2="1360" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="1400" y1="0" x2="1400" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="1440" y1="0" x2="1440" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="1480" y1="0" x2="1480" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="1520" y1="0" x2="1520" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="1560" y1="0" x2="1560" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="1600" y1="0" x2="1600" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="0" x2="1600" y2="0" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="40" x2="1600" y2="40" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="80" x2="1600" y2="80" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="120" x2="1600" y2="120" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="160" x2="1600" y2="160" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="200" x2="1600" y2="200" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="240" x2="1600" y2="240" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="280" x2="1600" y2="280" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="320" x2="1600" y2="320" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="360" x2="1600" y2="360" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="400" x2="1600" y2="400" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="440" x2="1600" y2="440" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="480" x2="1600" y2="480" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="520" x2="1600" y2="520" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="560" x2="1600" y2="560" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="600" x2="1600" y2="600" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="640" x2="1600" y2="640" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="680" x2="1600" y2="680" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="720" x2="1600" y2="720" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="760" x2="1600" y2="760" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="800" x2="1600" y2="800" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="840" x2="1600" y2="840" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="880" x2="1600" y2="880" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="920" x2="1600" y2="920" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="960" x2="1600" y2="960" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="1000" x2="1600" y2="1000" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="1040" x2="1600" y2="1040" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<line x1="0" y1="1080" x2="1600" y2="1080" stroke="#123049" stroke-width="1" stroke-linecap="round" opacity="0.22" />
+<rect x="24" y="24" width="1552" height="1032" rx="24" fill="none" stroke="#2fb4ff" stroke-width="2" opacity="0.9" />
+<rect x="34" y="34" width="1532" height="1012" rx="22" fill="none" stroke="#1f4260" stroke-width="2" opacity="0.9" />
+<rect x="55" y="50" width="1490" height="52" rx="12" fill="#0f1d30" stroke="#1f4260" stroke-width="2" />
+<circle cx="86" cy="76" r="7" fill="#ff7a7a" />
+<circle cx="112" cy="76" r="7" fill="#ffd166" />
+<circle cx="138" cy="76" r="7" fill="#5fe078" />
+<text x="160" y="84" font-size="24" fill="#92aec4" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">AYDEV // PROFILE.SYSTEM</text>
+<text x="1510" y="84" font-size="20" fill="#79ff8b" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">STATUS: ONLINE</text>
+<rect x="55" y="125" width="930" height="300" rx="20" fill="url(#panelgrad)" stroke="#1f4260" stroke-width="2" />
+<text x="85" y="185" font-size="54" fill="#ffffff" font-weight="800" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">AYDIN GURSOY</text>
+<text x="87" y="227" font-size="24" fill="#65d5ff" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">software engineer • computer science student • builder</text>
+<text x="88" y="272" font-size="24" fill="#79ff8b" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">&gt; react • full-stack • iot</text>
+<text x="88" y="306" font-size="24" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">&gt; design systems • testing • embedded-curious</text>
+<text x="88" y="340" font-size="24" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">&gt; accessibility • hardware-minded • always learning</text>
+<text x="88" y="382" font-size="20" fill="#92aec4" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><tspan x="88" dy="0">I build interfaces, systems and experiments across web, IoT</tspan><tspan x="88" dy="28">and emerging hardware. My route into tech started</tspan><tspan x="88" dy="28">unconventionally — from veterinary medicine to computer</tspan><tspan x="88" dy="28">science — and that mix still shapes the kinds of meaningful</tspan><tspan x="88" dy="28">things I want to create.</tspan></text>
+<rect x="720" y="180" width="200" height="150" rx="18" fill="#0a1727" stroke="#2fb4ff" stroke-width="2" />
+<rect x="760" y="210" width="120" height="90" rx="12" fill="#0e2438" stroke="#79ff8b" stroke-width="2" />
+<line x1="702" y1="210" x2="720" y2="210" stroke="#65d5ff" stroke-width="3" stroke-linecap="round" />
+<line x1="920" y1="210" x2="938" y2="210" stroke="#65d5ff" stroke-width="3" stroke-linecap="round" />
+<line x1="702" y1="232" x2="720" y2="232" stroke="#65d5ff" stroke-width="3" stroke-linecap="round" />
+<line x1="920" y1="232" x2="938" y2="232" stroke="#65d5ff" stroke-width="3" stroke-linecap="round" />
+<line x1="702" y1="254" x2="720" y2="254" stroke="#65d5ff" stroke-width="3" stroke-linecap="round" />
+<line x1="920" y1="254" x2="938" y2="254" stroke="#65d5ff" stroke-width="3" stroke-linecap="round" />
+<line x1="702" y1="276" x2="720" y2="276" stroke="#65d5ff" stroke-width="3" stroke-linecap="round" />
+<line x1="920" y1="276" x2="938" y2="276" stroke="#65d5ff" stroke-width="3" stroke-linecap="round" />
+<line x1="702" y1="298" x2="720" y2="298" stroke="#65d5ff" stroke-width="3" stroke-linecap="round" />
+<line x1="920" y1="298" x2="938" y2="298" stroke="#65d5ff" stroke-width="3" stroke-linecap="round" />
+<line x1="702" y1="320" x2="720" y2="320" stroke="#65d5ff" stroke-width="3" stroke-linecap="round" />
+<line x1="920" y1="320" x2="938" y2="320" stroke="#65d5ff" stroke-width="3" stroke-linecap="round" />
+<line x1="750" y1="162" x2="750" y2="180" stroke="#79ff8b" stroke-width="3" stroke-linecap="round" />
+<line x1="750" y1="330" x2="750" y2="348" stroke="#79ff8b" stroke-width="3" stroke-linecap="round" />
+<line x1="796" y1="162" x2="796" y2="180" stroke="#79ff8b" stroke-width="3" stroke-linecap="round" />
+<line x1="796" y1="330" x2="796" y2="348" stroke="#79ff8b" stroke-width="3" stroke-linecap="round" />
+<line x1="842" y1="162" x2="842" y2="180" stroke="#79ff8b" stroke-width="3" stroke-linecap="round" />
+<line x1="842" y1="330" x2="842" y2="348" stroke="#79ff8b" stroke-width="3" stroke-linecap="round" />
+<line x1="888" y1="162" x2="888" y2="180" stroke="#79ff8b" stroke-width="3" stroke-linecap="round" />
+<line x1="888" y1="330" x2="888" y2="348" stroke="#79ff8b" stroke-width="3" stroke-linecap="round" />
+<line x1="780" y1="225" x2="850" y2="225" stroke="#79ff8b" stroke-width="3" stroke-linecap="round" />
+<line x1="850" y1="225" x2="850" y2="270" stroke="#79ff8b" stroke-width="3" stroke-linecap="round" />
+<circle cx="850" cy="270" r="6" fill="#79ff8b" />
+<line x1="780" y1="265" x2="825" y2="265" stroke="#65d5ff" stroke-width="3" stroke-linecap="round" />
+<line x1="825" y1="265" x2="825" y2="210" stroke="#65d5ff" stroke-width="3" stroke-linecap="round" />
+<circle cx="825" cy="210" r="6" fill="#65d5ff" />
+<text x="776" y="268" font-size="24" fill="#e6f3ff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">HW + SW</text>
+<rect x="1010" y="125" width="535" height="300" rx="20" fill="url(#panelgrad)" stroke="#1f4260" stroke-width="2" />
+<text x="1040" y="172" font-size="28" fill="#ffffff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">CORE SNAPSHOT</text>
+<text x="1044" y="208" font-size="20" fill="#79ff8b" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">current.role</text>
+<text x="1210" y="208" font-size="20" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Software Engineer Intern @ SharkNinja</text>
+<text x="1044" y="242" font-size="20" fill="#79ff8b" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">previous.role</text>
+<text x="1210" y="242" font-size="20" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Software Engineer Intern @ Zebra Technologies</text>
+<text x="1044" y="276" font-size="20" fill="#79ff8b" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">education</text>
+<text x="1210" y="276" font-size="20" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">BSc Computer Science @ University of London</text>
+<text x="1044" y="310" font-size="20" fill="#79ff8b" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">next.frontier</text>
+<text x="1210" y="310" font-size="20" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Embedded systems &amp; robotics</text>
+<text x="1044" y="344" font-size="20" fill="#79ff8b" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">interests</text>
+<text x="1210" y="344" font-size="20" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Conservation tech • assistive tech • IoT</text>
+<text x="1044" y="378" font-size="20" fill="#79ff8b" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">location</text>
+<text x="1210" y="378" font-size="20" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">UK</text>
+<rect x="55" y="450" width="470" height="265" rx="18" fill="#0b1625" stroke="#1f4260" stroke-width="2" />
+<text x="80" y="490" font-size="28" fill="#ffffff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">JOURNEY.LOG</text>
+<circle cx="90" cy="526" r="5" fill="#79ff8b" />
+<text x="108" y="532" font-size="18" fill="#65d5ff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">2026 — NOW</text>
+<text x="220" y="532" font-size="17" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">SharkNinja — React e-commerce</text>
+<text x="220" y="552" font-size="17" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">migration and production journeys.</text>
+<circle cx="90" cy="580" r="5" fill="#79ff8b" />
+<text x="108" y="586" font-size="18" fill="#65d5ff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">2025 — 2026</text>
+<text x="220" y="586" font-size="17" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Zebra — enterprise front-end, design</text>
+<text x="220" y="606" font-size="17" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">systems and IoT work.</text>
+<circle cx="90" cy="634" r="5" fill="#79ff8b" />
+<text x="108" y="640" font-size="18" fill="#65d5ff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">CURRENT</text>
+<text x="220" y="640" font-size="17" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">UoL BSc — algorithms, databases,</text>
+<text x="220" y="660" font-size="17" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">mobile and physical computing.</text>
+<circle cx="90" cy="688" r="5" fill="#79ff8b" />
+<text x="108" y="694" font-size="18" fill="#65d5ff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">PRE-TECH</text>
+<text x="220" y="694" font-size="17" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Veterinary medicine background •</text>
+<text x="220" y="714" font-size="17" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Student of the Year x2.</text>
+<rect x="550" y="450" width="520" height="265" rx="18" fill="#0b1625" stroke="#1f4260" stroke-width="2" />
+<text x="575" y="490" font-size="28" fill="#ffffff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">PROJECTS.EXE</text>
+<text x="578" y="530" font-size="20" fill="#65d5ff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Hatchmosphere</text>
+<text x="720" y="530" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">IoT creature incubator using</text>
+<text x="720" y="548" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">live environmental sensor data.</text>
+<text x="720" y="568" font-size="15" fill="#92aec4" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">React • Node • ESP8266</text>
+<text x="578" y="587" font-size="20" fill="#65d5ff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">The Card Table</text>
+<text x="720" y="587" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Event platform for organisers</text>
+<text x="720" y="605" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">and attendee bookings.</text>
+<text x="720" y="625" font-size="15" fill="#92aec4" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Express • EJS • SQLite</text>
+<text x="578" y="644" font-size="20" fill="#65d5ff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Divercity</text>
+<text x="720" y="644" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Gamified AR biodiversity</text>
+<text x="720" y="662" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">exploration app in development.</text>
+<text x="720" y="682" font-size="15" fill="#92aec4" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">React Native • AR</text>
+<text x="578" y="701" font-size="20" fill="#65d5ff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Samurai Sidescroller</text>
+<text x="720" y="701" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">A 2D game experiment with</text>
+<text x="720" y="719" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">simple progression.</text>
+<text x="720" y="739" font-size="15" fill="#92aec4" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">JavaScript</text>
+<rect x="1095" y="450" width="450" height="265" rx="18" fill="#0b1625" stroke="#1f4260" stroke-width="2" />
+<text x="1120" y="490" font-size="28" fill="#ffffff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">SIGNAL / HIGHLIGHTS</text>
+<rect x="1120" y="516" width="392" height="48" rx="8" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="1134" y="532" font-size="18" fill="#79ff8b" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">[+]</text>
+<text x="1172" y="532" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Owned ~95% of the device tagging front</text>
+<text x="1172" y="548" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">end in Zebra Nucleus.</text>
+<rect x="1120" y="572" width="392" height="48" rx="8" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="1134" y="588" font-size="18" fill="#79ff8b" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">[+]</text>
+<text x="1172" y="588" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Built 20+ Lit components and 20+ Flutter</text>
+<text x="1172" y="604" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">components.</text>
+<rect x="1120" y="628" width="392" height="48" rx="8" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="1134" y="644" font-size="18" fill="#79ff8b" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">[+]</text>
+<text x="1172" y="644" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Wrote 30+ automated tests and fixed 30+</text>
+<text x="1172" y="660" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">application bugs.</text>
+<rect x="1120" y="684" width="392" height="48" rx="8" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="1134" y="700" font-size="18" fill="#79ff8b" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">[+]</text>
+<text x="1172" y="700" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Presented technical work in Nantes and</text>
+<text x="1172" y="716" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">spoke internally on responsible AI.</text>
+<rect x="1120" y="740" width="392" height="48" rx="8" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="1134" y="756" font-size="18" fill="#79ff8b" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">[+]</text>
+<text x="1172" y="756" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Top 6 / 400+ at the Bincom GenAI</text>
+<text x="1172" y="772" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Hackathon 2025.</text>
+<rect x="55" y="740" width="760" height="275" rx="18" fill="#0b1625" stroke="#1f4260" stroke-width="2" />
+<text x="80" y="780" font-size="28" fill="#ffffff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">TOOLKIT</text>
+<text x="86" y="824" font-size="19" fill="#65d5ff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Languages</text>
+<rect x="86" y="837" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="98" y="855" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">TypeScript</text>
+<rect x="86" y="873" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="98" y="891" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">JavaScript</text>
+<rect x="86" y="909" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="98" y="927" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Dart</text>
+<rect x="86" y="945" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="98" y="963" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Python</text>
+<rect x="86" y="981" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="98" y="999" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">C++</text>
+<rect x="86" y="1017" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="98" y="1035" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">SQL</text>
+<text x="270" y="824" font-size="19" fill="#65d5ff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Web &amp; mobile</text>
+<rect x="270" y="837" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="282" y="855" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">React</text>
+<rect x="270" y="873" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="282" y="891" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Lit</text>
+<rect x="270" y="909" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="282" y="927" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Flutter</text>
+<rect x="270" y="945" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="282" y="963" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">React Native</text>
+<rect x="270" y="981" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="282" y="999" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">HTML</text>
+<rect x="270" y="1017" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="282" y="1035" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">CSS</text>
+<text x="470" y="824" font-size="19" fill="#65d5ff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Backend &amp; systems</text>
+<rect x="470" y="837" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="482" y="855" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Node.js</text>
+<rect x="470" y="873" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="482" y="891" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Express</text>
+<rect x="470" y="909" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="482" y="927" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">SQLite</text>
+<rect x="470" y="945" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="482" y="963" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Docker</text>
+<rect x="470" y="981" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="482" y="999" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">ESP8266</text>
+<rect x="470" y="1017" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="482" y="1035" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">PlatformIO</text>
+<text x="650" y="824" font-size="19" fill="#65d5ff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Workflow &amp; quality</text>
+<rect x="650" y="837" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="662" y="855" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Git</text>
+<rect x="650" y="873" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="662" y="891" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">GitHub</text>
+<rect x="650" y="909" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="662" y="927" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Storybook</text>
+<rect x="650" y="945" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="662" y="963" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Mocha</text>
+<rect x="650" y="981" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="662" y="999" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Cypress</text>
+<rect x="650" y="1017" width="125" height="28" rx="14" fill="#0d1f33" stroke="#1a3952" stroke-width="1" />
+<text x="662" y="1035" font-size="16" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Playwright</text>
+<rect x="840" y="740" width="705" height="275" rx="18" fill="#0b1625" stroke="#1f4260" stroke-width="2" />
+<text x="865" y="780" font-size="28" fill="#ffffff" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">FIELD NOTES / LINKS</text>
+<text x="870" y="824" font-size="19" fill="#79ff8b" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Open source</text>
+<text x="1038" y="824" font-size="18" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Zeta Web + Zeta Flutter contributions</text>
+<text x="870" y="858" font-size="19" fill="#79ff8b" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Article</text>
+<text x="1038" y="858" font-size="18" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Under the Bonnet: Software — connected</text>
+<text x="1038" y="878" font-size="18" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Scalextric write-up</text>
+<text x="870" y="906" font-size="19" fill="#79ff8b" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Portfolio</text>
+<text x="1038" y="906" font-size="18" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">aydev.site</text>
+<text x="870" y="940" font-size="19" fill="#79ff8b" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">GitHub</text>
+<text x="1038" y="940" font-size="18" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">github.com/aygurs</text>
+<text x="870" y="974" font-size="19" fill="#79ff8b" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">LinkedIn</text>
+<text x="1038" y="974" font-size="18" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">linkedin.com/in/aydin-gursoy</text>
+<text x="870" y="1008" font-size="19" fill="#79ff8b" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">Exploring</text>
+<text x="1038" y="1008" font-size="18" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">full-stack projects • embedded systems •</text>
+<text x="1038" y="1028" font-size="18" fill="#e6f3ff" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">game ideas</text>
+<line x1="70" y1="1038" x2="250" y2="1038" stroke="#65d5ff" stroke-width="3" stroke-linecap="round" />
+<line x1="250" y1="1038" x2="280" y2="1010" stroke="#65d5ff" stroke-width="3" stroke-linecap="round" />
+<line x1="280" y1="1010" x2="400" y2="1010" stroke="#79ff8b" stroke-width="3" stroke-linecap="round" />
+<line x1="1200" y1="1038" x2="1380" y2="1038" stroke="#65d5ff" stroke-width="3" stroke-linecap="round" />
+<line x1="1380" y1="1038" x2="1410" y2="1008" stroke="#65d5ff" stroke-width="3" stroke-linecap="round" />
+<line x1="1410" y1="1008" x2="1520" y2="1008" stroke="#79ff8b" stroke-width="3" stroke-linecap="round" />
+<circle cx="400" cy="1010" r="6" fill="#79ff8b" />
+<circle cx="1520" cy="1008" r="6" fill="#79ff8b" />
+<text x="84" y="1062" font-size="20" fill="#92aec4" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">aygurs@github:~$ building meaningful things across software and hardware</text>
+<text x="1510" y="1062" font-size="18" fill="#92aec4" font-weight="500" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="end">v3 / retro-tech panel</text>
+</svg>
