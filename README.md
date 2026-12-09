@@ -1,6 +1,6 @@
 <!-- AYDEV / profile README -->
 <p align="center">
-  <img src="./assets/terminal.gif" alt="AYDEV terminal — Aydin Gursoy, software engineer and computer science student" width="100%" />
+  <img src="./assets/terminal-hq.gif" alt="AYDEV terminal — Aydin Gursoy, software engineer and computer science student" width="100%" />
 </p>
 
 <p align="center">
@@ -9,9 +9,17 @@
   <a href="https://github.com/aygurs?tab=repositories">[ REPOSITORIES ]</a>
 </p>
 
+<p align="center">
+  <samp>frontend • full-stack • IoT • open-source • embedded-curious</samp>
+</p>
+
+<p align="center">
+  <img src="./assets/divider-signal.gif" alt="animated retro divider" width="96%" />
+</p>
+
 ## `01 / whoami`
 
-Hey, I'm Aydin! I'm a UK-based software engineer intern and Computer Science student at the University of London.
+Hey, I'm Aydin — a UK-based software engineer intern and Computer Science student at the University of London.
 
 My route into tech wasn't exactly conventional. I spent four years studying veterinary medicine before switching to computer science, and I still find myself drawn to projects that connect technology with the natural world.
 
@@ -26,6 +34,10 @@ I'm particularly interested in conservation and assistive technology. I'd love t
 > current.focus     React, full-stack development, IoT
 > next.frontier     Embedded systems & robotics
 ```
+
+<p align="center">
+  <img src="./assets/divider-terminal.gif" alt="animated terminal divider" width="96%" />
+</p>
 
 ## `02 / journey.log`
 
@@ -48,6 +60,10 @@ I'm particularly interested in conservation and assistive technology. I'd love t
 
 </details>
 
+<p align="center">
+  <img src="./assets/divider-signal.gif" alt="animated retro divider" width="96%" />
+</p>
+
 ## `03 / projects.exe`
 
 | Project | Description | Stack |
@@ -59,15 +75,22 @@ I'm particularly interested in conservation and assistive technology. I'd love t
 
 ### Currently exploring
 
-**Divercity** — a university final-year project in development, exploring how a gamified AR mobile app could encourage people to discover urban biodiversity, learn about species and make their own spaces more wildlife-friendly.
+- **Divercity** — a university final-year project in development, exploring how a gamified AR mobile app could encourage people to discover urban biodiversity, learn about species and make their own spaces more wildlife-friendly.
+- A **retro-inspired farming / life-sim game concept** in Roblox Studio.
 
-I'm also experimenting with game design and a retro-inspired farming game concept in Roblox Studio.
+<p align="center">
+  <img src="./assets/divider-terminal.gif" alt="animated terminal divider" width="96%" />
+</p>
 
 ## `04 / open-source & field notes`
 
 - **[Zeta Web](https://github.com/ZebraDevs/zeta-web)** — contributed reusable TypeScript / Lit web components to Zebra's open-source design system.
 - **[Zeta Flutter](https://github.com/ZebraDevs/zeta_flutter)** — contributed cross-platform Flutter components and tests.
 - **[Under the Bonnet: Software](https://design.zebra.com/blog/scalextric-deep-dive-software/index.html)** — co-authored a technical write-up about a connected Scalextric racing project, including RFID events, a Dart backend, Flutter and Docker.
+
+<p align="center">
+  <img src="./assets/divider-signal.gif" alt="animated retro divider" width="96%" />
+</p>
 
 ## `05 / toolkit`
 
@@ -79,6 +102,10 @@ I'm also experimenting with game design and a retro-inspired farming game concep
 | **Hardware & systems** | `ESP8266` `PlatformIO` `Sensors` `Docker` |
 | **Testing** | `Mocha` `Cypress` `Playwright` `Open WC Testing` |
 | **Workflow** | `Git` `GitHub` `Bash` `Jira` `Figma` `Storybook` |
+
+<p align="center">
+  <img src="./assets/divider-terminal.gif" alt="animated terminal divider" width="96%" />
+</p>
 
 ## `06 / achievements.unlocked`
 
