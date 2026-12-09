@@ -1,6 +1,6 @@
 <!-- AYDEV / profile README -->
 <p align="center">
-  <img src="./assets/terminal-hq.gif" alt="AYDEV terminal — Aydin Gursoy, software engineer and computer science student" width="100%" />
+  <img src="./assets/terminal.gif" alt="AYDEV terminal — Aydin Gursoy, software engineer and computer science student" width="100%" />
 </p>
 
 <p align="center">
